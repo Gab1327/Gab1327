@@ -24,5 +24,5 @@ Cada projeto busca aplicar conhecimentos técnicos na resolução de problemas r
 
 ## 📫 Contato
 
-- LinkedIn: [Meu LinkedIn](https://www.linkedin.com/in/gabriel-silva-31aa53261/)
+- LinkedIn: https://www.linkedin.com/in/gabriel-silva-31aa53261/
 - E-mail: gabrielhenriqueborges4@gmail.com
