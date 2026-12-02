@@ -1,9 +1,28 @@
-# 👋 Olá! Eu sou o Gabriel Silva
+# Olá! Eu sou Gabriel Silva 👋
 
-Sou formado em curso técnico de Desenvolvimento de Sistemas. Atualmente estou no primeiro semestre da faculdade de Ciências de Dados.
-## 🚀 Tecnologias que estou aprendendo e usando
-- SQL e  Python
-## 📫 Entre em contato
-- Email: gabrielhenriqueborges4@gmail.com
+🎓 Técnico em Desenvolvimento de Sistemas e estudante de Ciência de Dados pela UNIVESP.
 
+📊 Tenho interesse em Análise de Dados, Banco de Dados e Business Intelligence.
 
+💻 Atualmente, estou desenvolvendo minhas habilidades em SQL, Python, Excel e Power BI, aplicando esses conhecimentos em projetos práticos.
+
+🚀 Meu objetivo é transformar dados em informações úteis, desenvolvendo soluções que ajudem empresas a tomar decisões melhores e otimizar seus processos.
+
+## 🛠️ Tecnologias e ferramentas
+
+- SQL Server
+- Python
+- Power BI
+- Excel
+- Git e GitHub
+
+## 📂 Projetos
+
+Neste perfil, compartilho projetos práticos de análise de dados, banco de dados e desenvolvimento de soluções tecnológicas.
+
+Cada projeto busca aplicar conhecimentos técnicos na resolução de problemas reais.
+
+## 📫 Contato
+
+- LinkedIn: [Meu LinkedIn](https://www.linkedin.com/in/gabriel-silva-31aa53261/)
+- E-mail: gabrielhenriqueborges4@gmail.com
